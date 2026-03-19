@@ -117,5 +117,6 @@ background-color: #400202;
     text-align: center;
     margin-top: 20px;
 }
+.about-me:hover,.education:hover,.experience:hover,.goals:hover {transform: translateY(-3px);}
 
 
